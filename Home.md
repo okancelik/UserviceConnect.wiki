@@ -65,7 +65,7 @@ Uygun Authenticationa göre aşağıdaki gibi örneklenir.
 **Kullanım :**
 
 
-`await asyncRequest.POST(string requestUrl, string stringJSON, string contentType = "application/json")`
+`await asyncRequest.POST(string requestUrl, string responseStringJSON, string contentType = "application/json")`
 
 * Gönderilen Url adresine gönderilen string  ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -100,3 +100,42 @@ Uygun Authenticationa göre aşağıdaki gibi örneklenir.
             object response;
             response = await asyncRequest.POST("http://192.168.1.79/ExampleApi/api/Products/Create", json);
 
+### 3. PUT
+
+**Kullanım :**
+
+
+`await asyncRequest.PUT(string requestUrl, string responseStringJSON, string contentType = "application/json")`
+
+* Gönderilen Url adresine gönderilen string  ile  PUT metoduyla istekte bulunur.
+* Geriye json formatında String Döner.
+* Content Type Default olarak "application/json" dur.
+
+**Örn :**
+
+            // Not Authentication. 
+
+            UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest();
+            string json = "{'Key':Value,'Key':Value}";
+            object response;
+            response = await asyncRequest.PUT("http://192.168.1.79/ExampleApi/api/Products/Update", json);
+
+            *****************************************************************************************
+
+            // Basic Authentication. 
+
+            UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest("user1","1234");
+            string json = "{'Key':Value,'Key':Value}";
+            object response;
+            response = await asyncRequest.PUT("http://192.168.1.79/ExampleApi/api/Products/Update", json);
+
+            *****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C66AGZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjdfHGDHGDfghdghdgh";
+
+            UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest(accessToken);
+            string json = "{'Key':Value,'Key':Value}";
+            object response;
+            response = await asyncRequest.PUT("http://192.168.1.79/ExampleApi/api/Products/Update", json);
