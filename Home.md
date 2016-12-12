@@ -139,3 +139,41 @@ Uygun Authenticationa göre aşağıdaki gibi örneklenir.
             string json = "{'Key':Value,'Key':Value}";
             object response;
             response = await asyncRequest.PUT("http://192.168.1.79/ExampleApi/api/Products/Update", json);
+
+### 1. GET
+
+**Kullanım :**
+
+
+`await asyncRequest.GET(string requestUrl, string contentType = "application/json")`
+
+* Gönderilen Url adresine DELETE metoduyla istekte bulunur.
+* Geriye json formatında String Döner.
+* Content Type Default olarak "application/json" dur. 
+
+**Örn :**
+
+            // Not Authentication. 
+
+            UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest();
+            object response;
+            response = request.DELETE("http://192.168.1.79/ExampleApi/api/Products/Delete/5");
+
+            *****************************************************************************************
+
+            // Basic Authentication. 
+
+            UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest("user1","1234");
+            object response;
+            response = request.DELETE("http://192.168.1.79/ExampleApi/api/Products/Delete/5");
+
+            *****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C66AGZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjdfHGDHGDfghdghdgh";
+
+            UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest(accessToken);
+            object response;
+            response = request.DELETE("http://192.168.1.79/ExampleApi/api/Products/Delete/5");
+
