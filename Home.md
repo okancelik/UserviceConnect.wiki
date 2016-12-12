@@ -140,7 +140,7 @@ Uygun Authenticationa göre aşağıdaki gibi örneklenir.
             object response;
             response = await asyncRequest.PUT("http://192.168.1.79/ExampleApi/api/Products/Update", json);
 
-### 1. GET
+### 4. DELETE
 
 **Kullanım :**
 
