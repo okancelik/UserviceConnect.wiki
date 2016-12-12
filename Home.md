@@ -54,7 +54,7 @@ Uygun Authenticationa göre aşağıdaki gibi örneklenir.
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C66AGZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjdfHGDHGDfghdghdgh";
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest(accessToken);
             object response;
@@ -93,7 +93,7 @@ Uygun Authenticationa göre aşağıdaki gibi örneklenir.
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C66AGZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjdfHGDHGDfghdghdgh";
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest(accessToken);
             string json = "{'Key':Value,'Key':Value}";
@@ -133,7 +133,7 @@ Uygun Authenticationa göre aşağıdaki gibi örneklenir.
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C66AGZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjdfHGDHGDfghdghdgh";
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest(accessToken);
             string json = "{'Key':Value,'Key':Value}";
@@ -171,7 +171,7 @@ Uygun Authenticationa göre aşağıdaki gibi örneklenir.
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C66AGZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjdfHGDHGDfghdghdgh";
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest(accessToken);
             object response;
