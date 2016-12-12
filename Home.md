@@ -145,7 +145,7 @@ Uygun Authenticationa göre aşağıdaki gibi örneklenir.
 **Kullanım :**
 
 
-`await asyncRequest.GET(string requestUrl, string contentType = "application/json")`
+`await asyncRequest.DELETE(string requestUrl, string contentType = "application/json")`
 
 * Gönderilen Url adresine DELETE metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
