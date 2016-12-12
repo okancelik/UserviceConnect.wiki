@@ -8,15 +8,15 @@ Uygun Authenticationa göre aşağıdaki gibi örneklenir.
 
 * Not Authentication.
 
-`UHttpServiceAsyncRequest httpServiceAsyncRequest = new UHttpServiceAsyncRequest(); `
+`UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest(); `
 
 * Basic Authentication.
 
-`UHttpServiceAsyncRequest httpServiceAsyncRequest = new UHttpServiceAsyncRequest("userName","password");` 
+`UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest("userName","password");` 
 `
 * Token Based Authentication.
 
-`UHttpServiceAsyncRequest httpServiceAsyncRequest = new UHttpServiceAsyncRequest("accessToken");`
+`UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest("accessToken");`
 
 ***
 
@@ -24,7 +24,7 @@ Uygun Authenticationa göre aşağıdaki gibi örneklenir.
 
 ### 1. GET
 
-**Kullanım ** : `await httpServiceAsyncRequest.GET(string requestUrl, string contentType = "application/json")`
+**Kullanım ** : `await asyncRequest.GET(string requestUrl, string contentType = "application/json")`
 
 * Gönderilen Url adresine GET metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
