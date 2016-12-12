@@ -3,6 +3,7 @@
 UWP uygularda servis isteklerini kolaylaştıran dll kütüphanesi.
 
 **Örnekleme**
+
 Uygun Authenticationa göre aşağıdaki gibi örneklenir.
 
 
@@ -24,18 +25,78 @@ Uygun Authenticationa göre aşağıdaki gibi örneklenir.
 
 ### 1. GET
 
-**Kullanım ** : `await asyncRequest.GET(string requestUrl, string contentType = "application/json")`
+**Kullanım :**
+
+
+`await asyncRequest.GET(string requestUrl, string contentType = "application/json")`
 
 * Gönderilen Url adresine GET metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
 * Content Type Default olarak "application/json" dur. 
 
-**Örn : **
+**Örn :**
+
+            // Not Authentication. 
 
             UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest();
             object response;
             response = await asyncRequest.GET("http://192.168.1.79/ExampleApi/api/Products/Gets");
 
+            *****************************************************************************************
+
+            // Basic Authentication. 
+
+            UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest("user1","1234");
+            object response;
+            response = await asyncRequest.GET("http://192.168.1.79/ExampleApi/api/Products/Gets");
+
+            *****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C66AGZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjdfHGDHGDfghdghdgh";
+
+            UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest(accessToken);
+            object response;
+            response = await asyncRequest.GET("http://192.168.1.79/ExampleApi/api/Products/Gets");
+
+### 2. POST
+
+**Kullanım :**
 
 
+`await asyncRequest.POST(string requestUrl, string stringJSON, string contentType = "application/json")`
+
+* Gönderilen Url adresine gönderilen string  ile  POST  metoduyla istekte bulunur.
+* Geriye json formatında String Döner.
+* Content Type Default olarak "application/json" dur.
+
+**Örn :**
+
+            // Not Authentication. 
+
+            UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest();
+            string json = "{'Key':Value,'Key':Value}";
+            object response;
+            response = await asyncRequest.POST("http://192.168.1.79/ExampleApi/api/Products/Create", json);
+
+            *****************************************************************************************
+
+            // Basic Authentication. 
+
+            UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest("user1","1234");
+            string json = "{'Key':Value,'Key':Value}";
+            object response;
+            response = await asyncRequest.POST("http://192.168.1.79/ExampleApi/api/Products/Create", json);
+
+            *****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C66AGZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjdfHGDHGDfghdghdgh";
+
+            UHttpServiceAsyncRequest asyncRequest = new UHttpServiceAsyncRequest(accessToken);
+            string json = "{'Key':Value,'Key':Value}";
+            object response;
+            response = await asyncRequest.POST("http://192.168.1.79/ExampleApi/api/Products/Create", json);
 
